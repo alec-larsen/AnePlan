@@ -21,7 +21,7 @@ master.title("AneTask Control Panel")
 
 tasks = Toplevel()
 tasks.iconbitmap(str(_ROOT_DIRECTORY) + "/assets/AnePlanL.ico")
-tasks.geometry("500x800")
+tasks.geometry("520x800")
 tasks.title("AneTasklist")
 
 #Add canvas, which we can use to attach scrollbar.
