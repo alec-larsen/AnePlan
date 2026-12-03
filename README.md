@@ -4,6 +4,9 @@ AnePlan has arisen from my overwhelming urge to micromanage all of the outstandi
 
 While this application remains far from its final form, it currently has all of the basic functions required to build and modify tasklists.
 
+### A Brief Note
+*AnePlan stores its tasklist in Local App Data. The tasklist is negligible in size (<100kB in every use case I've had) but should you wish to delete it anyway, search "%appdata%" in the directory bar of File Explorer, move up a level to the "AppData" directory, and enter Local. The AnePlan folder contained in this directory should contain any and all data AnePlan has saved to your system.*
+
 ## Current Features
 ### Add Tasks
 Provide a task name, weight, and parent task (if applicable) and AnePlan will handle the rest!
